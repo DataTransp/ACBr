@@ -1,33 +1,33 @@
 {******************************************************************************}
 { Projeto: Componentes ACBr                                                    }
-{  Biblioteca multiplataforma de componentes Delphi para interação com equipa- }
-{ mentos de Automação Comercial utilizados no Brasil                           }
+{  Biblioteca multiplataforma de componentes Delphi para interaï¿½ï¿½o com equipa- }
+{ mentos de Automaï¿½ï¿½o Comercial utilizados no Brasil                           }
 {                                                                              }
 { Direitos Autorais Reservados (c) 2020 Daniel Simoes de Almeida               }
 {                                                                              }
 { Colaboradores nesse arquivo: Italo Giurizzato Junior                         }
 {                                                                              }
-{  Você pode obter a última versão desse arquivo na pagina do  Projeto ACBr    }
+{  Vocï¿½ pode obter a ï¿½ltima versï¿½o desse arquivo na pagina do  Projeto ACBr    }
 { Componentes localizado em      http://www.sourceforge.net/projects/acbr      }
 {                                                                              }
-{  Esta biblioteca é software livre; você pode redistribuí-la e/ou modificá-la }
-{ sob os termos da Licença Pública Geral Menor do GNU conforme publicada pela  }
-{ Free Software Foundation; tanto a versão 2.1 da Licença, ou (a seu critério) }
-{ qualquer versão posterior.                                                   }
+{  Esta biblioteca ï¿½ software livre; vocï¿½ pode redistribuï¿½-la e/ou modificï¿½-la }
+{ sob os termos da Licenï¿½a Pï¿½blica Geral Menor do GNU conforme publicada pela  }
+{ Free Software Foundation; tanto a versï¿½o 2.1 da Licenï¿½a, ou (a seu critï¿½rio) }
+{ qualquer versï¿½o posterior.                                                   }
 {                                                                              }
-{  Esta biblioteca é distribuída na expectativa de que seja útil, porém, SEM   }
-{ NENHUMA GARANTIA; nem mesmo a garantia implícita de COMERCIABILIDADE OU      }
-{ ADEQUAÇÃO A UMA FINALIDADE ESPECÍFICA. Consulte a Licença Pública Geral Menor}
-{ do GNU para mais detalhes. (Arquivo LICENÇA.TXT ou LICENSE.TXT)              }
+{  Esta biblioteca ï¿½ distribuï¿½da na expectativa de que seja ï¿½til, porï¿½m, SEM   }
+{ NENHUMA GARANTIA; nem mesmo a garantia implï¿½cita de COMERCIABILIDADE OU      }
+{ ADEQUAï¿½ï¿½O A UMA FINALIDADE ESPECï¿½FICA. Consulte a Licenï¿½a Pï¿½blica Geral Menor}
+{ do GNU para mais detalhes. (Arquivo LICENï¿½A.TXT ou LICENSE.TXT)              }
 {                                                                              }
-{  Você deve ter recebido uma cópia da Licença Pública Geral Menor do GNU junto}
-{ com esta biblioteca; se não, escreva para a Free Software Foundation, Inc.,  }
-{ no endereço 59 Temple Street, Suite 330, Boston, MA 02111-1307 USA.          }
-{ Você também pode obter uma copia da licença em:                              }
+{  Vocï¿½ deve ter recebido uma cï¿½pia da Licenï¿½a Pï¿½blica Geral Menor do GNU junto}
+{ com esta biblioteca; se nï¿½o, escreva para a Free Software Foundation, Inc.,  }
+{ no endereï¿½o 59 Temple Street, Suite 330, Boston, MA 02111-1307 USA.          }
+{ Vocï¿½ tambï¿½m pode obter uma copia da licenï¿½a em:                              }
 { http://www.opensource.org/licenses/lgpl-license.php                          }
 {                                                                              }
-{ Daniel Simões de Almeida - daniel@projetoacbr.com.br - www.projetoacbr.com.br}
-{       Rua Coronel Aureliano de Camargo, 963 - Tatuí - SP - 18270-170         }
+{ Daniel Simï¿½es de Almeida - daniel@projetoacbr.com.br - www.projetoacbr.com.br}
+{       Rua Coronel Aureliano de Camargo, 963 - Tatuï¿½ - SP - 18270-170         }
 {******************************************************************************}
 
 {$I ACBr.inc}
@@ -58,7 +58,7 @@ uses
 
 const
   ACBRMDFE_NAMESPACE = 'http://www.portalfiscal.inf.br/mdfe';
-  ACBRMDFE_CErroAmbDiferente = 'Ambiente do XML (tpAmb) é diferente do '+
+  ACBRMDFE_CErroAmbDiferente = 'Ambiente do XML (tpAmb) ï¿½ diferente do '+
      'configurado no Componente (Configuracoes.WebServices.Ambiente)';
 
 type
@@ -122,7 +122,7 @@ type
 
     function GetURLConsulta(const CUF: integer;
       const TipoAmbiente: TACBrTipoAmbiente;
-      const Versao: Double): String;
+      const Versao: Double): String; virtual;
     function GetURLQRCode(FMDFe: TMDFe): String;
 
     function IdentificaSchema(const AXML: String): TSchemaMDFe;
@@ -247,7 +247,7 @@ begin
       FDAMDFe.RemoveFreeNotification(Self);
 
     OldValue := FDAMDFe;   // Usa outra variavel para evitar Loop Infinito
-    FDAMDFe  := Value;    // na remoção da associação dos componentes
+    FDAMDFe  := Value;    // na remoï¿½ï¿½o da associaï¿½ï¿½o dos componentes
 
     if Assigned(OldValue) then
       if Assigned(OldValue.ACBrMDFe) then
@@ -272,8 +272,8 @@ function TACBrMDFe.GetURLConsulta(const CUF: integer;
 //  VersaoDFe: TVersaoMDFe;
 //  ok: Boolean;
 begin
-  // Se futuramente viermos a ter versões diferentes de URL de consulta
-  // devemos descomentar as linhas e trocar o zero da função abaixo pela variável
+  // Se futuramente viermos a ter versï¿½es diferentes de URL de consulta
+  // devemos descomentar as linhas e trocar o zero da funï¿½ï¿½o abaixo pela variï¿½vel
   // VersaoDFe
 //  VersaoDFe := DblToVersaoMDFe(ok, Versao);
   Result := LerURLDeParams('MDFe', CodigoUFparaUF(CUF), TipoAmbiente, 'URL-ConsultaMDFe', 0);
@@ -294,10 +294,10 @@ begin
   // Passo 1
   sEntrada := 'chMDFe=' + idMDFe + '&tpAmb=' + TipoAmbienteToStr(FMDFe.Ide.tpAmb);
 
-  // Passo 2 calcular o SHA-1 da string idMDFe se emissão em contingência
+  // Passo 2 calcular o SHA-1 da string idMDFe se emissï¿½o em contingï¿½ncia
   if FMDFe.ide.tpEmis = teContingencia then
   begin
-    // Tipo de Emissão em Contingência
+    // Tipo de Emissï¿½o em Contingï¿½ncia
     SSL.CarregarCertificadoSeNecessario;
     sign := SSL.CalcHash(idMDFe, dgstSHA1, outBase64, True);
     Passo2 := '&sign='+sign;
@@ -418,7 +418,7 @@ var
   NomeServico, NomeSchema, ArqSchema: String;
   Versao: Double;
 begin
-  // Procura por Versão na pasta de Schemas //
+  // Procura por Versï¿½o na pasta de Schemas //
   NomeServico := LayOutToServico(ALayOut);
   NomeSchema := NomeServicoToNomeSchema(NomeServico);
   ArqSchema := '';
@@ -623,7 +623,7 @@ begin
     GerarException(ACBrStr('ERRO: Nenhum MDF-e adicionado ao Lote'));
 
   if Manifestos.Count > 1 then
-    GerarException(ACBrStr('ERRO: Conjunto de MDF-e transmitidos (máximo de 1 MDF-e)' +
+    GerarException(ACBrStr('ERRO: Conjunto de MDF-e transmitidos (mï¿½ximo de 1 MDF-e)' +
       ' excedido. Quantidade atual: ' + IntToStr(Manifestos.Count)));
 
   Manifestos.Assinar;
@@ -650,12 +650,12 @@ begin
     GerarException(ACBrStr('ERRO: Nenhum Evento adicionado ao Lote'));
 
   if EventoMDFe.Evento.Count > 1 then
-    GerarException(ACBrStr('ERRO: Conjunto de Eventos transmitidos (máximo de 1) ' +
+    GerarException(ACBrStr('ERRO: Conjunto de Eventos transmitidos (mï¿½ximo de 1) ' +
       'excedido. Quantidade atual: ' + IntToStr(EventoMDFe.Evento.Count)));
 
   WebServices.EnvEvento.idLote := idLote;
 
-  {Atribuir nSeqEvento, CNPJ, Chave e/ou Protocolo quando não especificar}
+  {Atribuir nSeqEvento, CNPJ, Chave e/ou Protocolo quando nï¿½o especificar}
   for i := 0 to EventoMDFe.Evento.Count - 1 do
   begin
     if EventoMDFe.Evento.Items[i].InfEvento.nSeqEvento = 0 then
@@ -677,7 +677,7 @@ begin
         end;
 
         if j = Manifestos.Count then
-          GerarException( ACBrStr('Não existe MDFe com a chave ['+chMDFe+'] carregado') );
+          GerarException( ACBrStr('Nï¿½o existe MDFe com a chave ['+chMDFe+'] carregado') );
       end
       else
         j := 0;
@@ -717,7 +717,7 @@ end;
 procedure TACBrMDFe.ImprimirEvento;
 begin
   if not Assigned(DAMDFE) then
-     raise EACBrMDFeException.Create('Componente DAMDFE não associado.')
+     raise EACBrMDFeException.Create('Componente DAMDFE nï¿½o associado.')
   else
      DAMDFE.ImprimirEVENTO(nil);
 end;
@@ -725,7 +725,7 @@ end;
 procedure TACBrMDFe.ImprimirEventoPDF;
 begin
   if not Assigned(DAMDFE) then
-     raise EACBrMDFeException.Create('Componente DAMDFE não associado.')
+     raise EACBrMDFeException.Create('Componente DAMDFE nï¿½o associado.')
   else
      DAMDFE.ImprimirEVENTOPDF;
 end;
@@ -757,9 +757,9 @@ end;
 function TACBrMDFe.DistribuicaoDFePorChaveMDFe(const ACNPJCPF,
   AchMDFe: String): Boolean;
 begin
-  // Aguardando a SEFAZ implementar esse recurso já existente para a NF-e.
+  // Aguardando a SEFAZ implementar esse recurso jï¿½ existente para a NF-e.
   Result := False;
-  GerarException('Aguardando a SEFAZ implementar esse recurso já existente para a NF-e.');
+  GerarException('Aguardando a SEFAZ implementar esse recurso jï¿½ existente para a NF-e.');
 
 //  Result := Distribuicao(ACNPJCPF, '', '', AchMDFe);
 end;
