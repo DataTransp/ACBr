@@ -2,7 +2,7 @@
 
 $SvnUrl = "https://svn.code.sf.net/p/acbr/code/trunk2"
 $GitRemoteUrl = "https://github.com/DataTransp/ACBr.git"
-$Branch = "master"
+$Branch = "ACBR"
 $LocalDir = ".\"
 $PushBatchSize = 200 # Envia para o GitHub a cada 200 revisões para segurança
 
@@ -22,30 +22,56 @@ if (-Not (Test-Path "$LocalDir\.git")) {
 } else {
     Set-Location $LocalDir
     Write-Host "Sincronizando branch local $Branch com o GitHub..." -ForegroundColor Cyan
-    git pull origin $Branch
+    git pull DataTransp $Branch
 }
 
 # 2. Descobre qual foi a última revisão SVN já sincronizada no Git
-$LastCommitMsg = git log -1 --pretty=%B
-Write-Host "`nUltimo commit encontrado no Git:" -ForegroundColor Yellow
-Write-Host $LastCommitMsg -ForegroundColor Gray
+$RecentCommits = git log -n 20 --pretty=format:"%B---END---"
+$CommitList = $RecentCommits -split "---END---"
 
 $StartRev = 0
-if ($LastCommitMsg -match "revision=(\d+)" -or $LastCommitMsg -match "\[SVN r(\d+)\]" -or $LastCommitMsg -match "\br(\d+)\b") {
-    $StartRev = [int]$Matches[1]
-    Write-Host "`nRevisao base detectada automaticamente: r$StartRev" -ForegroundColor Green
+foreach ($CommitMsg in $CommitList) {
+    $CleanMsg = $CommitMsg.Trim()
+    if ([string]::IsNullOrWhiteSpace($CleanMsg)) { continue }
+
+    if ($CleanMsg -match "\[SVN r(\d+)\]") {
+        $StartRev = [int]$Matches[1]
+        break
+    } elseif ($CleanMsg -match "revision=(\d+)") {
+        $StartRev = [int]$Matches[1]
+        break
+    } elseif ($CleanMsg -match "\br(\d+)\b") {
+        $StartRev = [int]$Matches[1]
+        break
+    }
+}
+
+if ($StartRev -gt 0) {
+    Write-Host "`nUltima revisao SVN detectada no historico Git: r$StartRev" -ForegroundColor Green
 } else {
+    $LastCommitMsg = git log -1 --pretty=%B
+    Write-Host "`nUltimo commit encontrado no Git (sem revisao identificada):" -ForegroundColor Yellow
+    Write-Host $LastCommitMsg -ForegroundColor Gray
     $InputRev = Read-Host "`nDigite o numero da revisao SVN correspondente a esse ultimo commit"
     $StartRev = [int]$InputRev
 }
 
-# 3. Vincula ao SVN na revisão base caso a pasta .svn ainda não exista
+if ($StartRev -le 0) {
+    Write-Host "ERRO: Numero de revisao invalido ($StartRev)." -ForegroundColor Red
+    exit
+}
+
+# 3. Vincula ou alinha a pasta ao SVN exatamente na revisão base ($StartRev)
 if (-Not (Test-Path ".svn")) {
     Write-Host "Vinculando pasta ao SVN do ACBr na revisao r$StartRev (aguarde)..." -ForegroundColor Cyan
-    svn checkout -r $StartRev $SvnUrl . --force
+    svn checkout -r $StartRev $SvnUrl . --force | Out-Null
     if (-Not (Select-String -Path ".git\info\exclude" -Pattern "\.svn/" -Quiet -ErrorAction SilentlyContinue)) {
         Add-Content -Path ".git\info\exclude" -Value ".svn/"
     }
+} else {
+    Write-Host "Alinhando working copy do SVN para a revisao base r$StartRev..." -ForegroundColor Cyan
+    svn cleanup | Out-Null
+    svn update -r $StartRev --accept theirs-full | Out-Null
 }
 
 # 4. Busca no SVN todas as revisões atrasadas até a atual (HEAD)
