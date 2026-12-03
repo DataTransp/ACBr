@@ -22,6 +22,7 @@ if (-Not (Test-Path "$LocalDir\.git")) {
 } else {
     Set-Location $LocalDir
     Write-Host "Sincronizando branch local $Branch com o GitHub..." -ForegroundColor Cyan
+    git checkout $Branch
     git pull DataTransp $Branch
 }
 
@@ -125,11 +126,11 @@ foreach ($Entry in $Entries) {
     # Faz push parcial a cada 200 commits para não perder progresso
     if ($Count -gt 0 -and ($Count % $PushBatchSize -eq 0)) {
         Write-Host "Enviando lote de $PushBatchSize commits para o GitHub..." -ForegroundColor Yellow
-        git push origin $Branch
+        git push DataTransp $Branch
     }
 }
 
 # 6. Envia os commits restantes para o GitHub
 Write-Host "Enviando commits finais para o GitHub..." -ForegroundColor Cyan
-git push origin $Branch
+git push DataTransp $Branch
 Write-Host "Sincronizacao completa! Repositorio atualizado ate r$HeadRev." -ForegroundColor Green
