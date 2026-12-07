@@ -1,0 +1,2302 @@
+Versao Instalador: 3.3.4.13
+Executado em: 07/12/2026 13:59:11
+Versão do delphi: Delphi 13 Florence Win32
+Dir. Instalação : D:\Componentes\ACBr\
+Dir. Bibliotecas: D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\<Configuração>
+Modos de compilação: Release, Debug
+Registros órfãos removidos: 0
+Instala pacotes na IDE: True
+Não foi possível obter informações SVN.
+
+-- Pré Instalação...
+Removendo librarypaths da instalação anterior do ACBr na IDE...
+...OK
+Removendo pacotes da instalação anterior do ACBr na IDE...
+...OK
+Criando diretórios de bibliotecas para Win32...
+Removidos 2475 arquivos soltos na raiz de "D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32" (layout antigo).
+...OK
+Adicionando library paths para Win32...
+Adicionados 193 diretórios ao Library Path de Win32.
+...OK
+Adicionando a pasta dos BPLs Win32 ao PATH do Delphi...
+...OK
+
+COMPILANDO OS PACOTES Win32 em Release...
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\synapse\ACBr_synapse.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\synapse\ACBr_synapse.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+44712 lines, 0.47 seconds, 384172 bytes code, 29436 bytes data.
+Compilation success
+Pacote "ACBr_synapse.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrComum\ACBr_Comum.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrComum\ACBr_Comum.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+96360 lines, 0.39 seconds, 543920 bytes code, 19852 bytes data.
+Compilation success
+Pacote "ACBr_Comum.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrComum\DCLACBr_Comum.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrComum\DCLACBr_Comum.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2874 lines, 0.25 seconds, 12200 bytes code, 192 bytes data.
+Compilation success
+Pacote "DCLACBr_Comum.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrOpenSSL\ACBr_OpenSSL.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrOpenSSL\ACBr_OpenSSL.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+18195 lines, 0.16 seconds, 120628 bytes code, 1764 bytes data.
+Compilation success
+Pacote "ACBr_OpenSSL.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrOpenSSL\DCLACBr_OpenSSL.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrOpenSSL\DCLACBr_OpenSSL.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+105 lines, 0.11 seconds, 7132 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_OpenSSL.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrLibXML2\ACBr_LibXML2.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrLibXML2\ACBr_LibXML2.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+7832 lines, 0.12 seconds, 39688 bytes code, 432 bytes data.
+Compilation success
+Pacote "ACBr_LibXML2.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDiversos\ACBr_Diversos.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDiversos\ACBr_Diversos.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+50159 lines, 0.38 seconds, 268284 bytes code, 8796 bytes data.
+Compilation success
+Pacote "ACBr_Diversos.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDiversos\DCLACBr_Diversos.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDiversos\DCLACBr_Diversos.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2732 lines, 0.17 seconds, 9980 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_Diversos.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\PCNComum\ACBr_PCNComum.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\PCNComum\ACBr_PCNComum.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+42649 lines, 0.20 seconds, 192780 bytes code, 1516 bytes data.
+Compilation success
+Pacote "ACBr_PCNComum.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrSerial\ACBr_Serial.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrSerial\ACBr_Serial.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+452415 lines, 1.95 seconds, 2264784 bytes code, 3756 bytes data.
+Compilation success
+Pacote "ACBr_Serial.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrSerial\DCLACBr_Serial.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrSerial\DCLACBr_Serial.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+11006 lines, 0.28 seconds, 28600 bytes code, 188 bytes data.
+Compilation success
+Pacote "DCLACBr_Serial.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBr_TXTComum.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBr_TXTComum.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+6756 lines, 0.20 seconds, 196672 bytes code, 27132 bytes data.
+Compilation success
+Pacote "ACBr_TXTComum.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrConvenio115\ACBr_Convenio115.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrConvenio115\ACBr_Convenio115.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+3862 lines, 0.12 seconds, 40124 bytes code, 300 bytes data.
+Compilation success
+Pacote "ACBr_Convenio115.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrConvenio115\DCLACBr_Convenio115.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrConvenio115\DCLACBr_Convenio115.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2642 lines, 0.11 seconds, 7104 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_Convenio115.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrLFD\ACBr_LFD.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrLFD\ACBr_LFD.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+23366 lines, 0.50 seconds, 326188 bytes code, 380 bytes data.
+Compilation success
+Pacote "ACBr_LFD.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrLFD\DCLACBr_LFD.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrLFD\DCLACBr_LFD.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2645 lines, 0.16 seconds, 7408 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_LFD.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrEDI\ACBr_EDI.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrEDI\ACBr_EDI.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+22375 lines, 0.23 seconds, 192352 bytes code, 200 bytes data.
+Compilation success
+Pacote "ACBr_EDI.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrEDI\DCLACBr_EDI.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrEDI\DCLACBr_EDI.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2675 lines, 0.14 seconds, 7176 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_EDI.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrPAF\ACBr_PAF.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrPAF\ACBr_PAF.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+58584 lines, 0.56 seconds, 160108 bytes code, 352 bytes data.
+Compilation success
+Pacote "ACBr_PAF.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrPAF\DCLACBr_PAF.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrPAF\DCLACBr_PAF.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2643 lines, 0.14 seconds, 7472 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_PAF.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrSEF2\ACBr_SEF2.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrSEF2\ACBr_SEF2.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+44116 lines, 0.31 seconds, 214100 bytes code, 224 bytes data.
+Compilation success
+Pacote "ACBr_SEF2.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrSEF2\DCLACBr_SEF2.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrSEF2\DCLACBr_SEF2.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2642 lines, 0.14 seconds, 7184 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_SEF2.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrSintegra\ACBr_Sintegra.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrSintegra\ACBr_Sintegra.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+6596 lines, 0.16 seconds, 94588 bytes code, 176 bytes data.
+Compilation success
+Pacote "ACBr_Sintegra.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrSintegra\DCLACBr_Sintegra.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrSintegra\DCLACBr_Sintegra.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+101 lines, 0.12 seconds, 6988 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_Sintegra.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrSPED\ACBr_SPED.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrSPED\ACBr_SPED.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+236783 lines, 1.31 seconds, 1646428 bytes code, 720 bytes data.
+Compilation success
+Pacote "ACBr_SPED.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrSPED\DCLACBr_SPED.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrSPED\DCLACBr_SPED.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+69 lines, 0.16 seconds, 7856 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_SPED.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrSPED\Importar\ACBr_SPEDImportar.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrSPED\Importar\ACBr_SPEDImportar.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+7859 lines, 0.36 seconds, 122260 bytes code, 260 bytes data.
+Compilation success
+Pacote "ACBr_SPEDImportar.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrSPED\Importar\DCLACBr_SPEDImportar.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrSPED\Importar\DCLACBr_SPEDImportar.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2643 lines, 0.16 seconds, 7644 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_SPEDImportar.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrDeSTDA\ACBr_DeSTDA.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrDeSTDA\ACBr_DeSTDA.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+3338 lines, 0.22 seconds, 55000 bytes code, 212 bytes data.
+Compilation success
+Pacote "ACBr_DeSTDA.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrDeSTDA\DCLACBr_DeSTDA.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrDeSTDA\DCLACBr_DeSTDA.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+94 lines, 0.12 seconds, 7124 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_DeSTDA.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrPonto\ACBr_Ponto.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrPonto\ACBr_Ponto.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+13584 lines, 0.23 seconds, 63244 bytes code, 284 bytes data.
+Compilation success
+Pacote "ACBr_Ponto.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrPonto\DCLACBr_Ponto.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrPonto\DCLACBr_Ponto.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2670 lines, 0.12 seconds, 7156 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_Ponto.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrLCDPR\ACBr_LCDPR.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrLCDPR\ACBr_LCDPR.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2510 lines, 0.25 seconds, 36492 bytes code, 236 bytes data.
+Compilation success
+Pacote "ACBr_LCDPR.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrLCDPR\DCLACBr_LCDPR.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrLCDPR\DCLACBr_LCDPR.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+91 lines, 0.12 seconds, 7108 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_LCDPR.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrADRCST\ACBr_ADRCST.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrADRCST\ACBr_ADRCST.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+26895 lines, 0.23 seconds, 67072 bytes code, 208 bytes data.
+Compilation success
+Pacote "ACBr_ADRCST.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrADRCST\DCLACBr_ADRCST.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrADRCST\DCLACBr_ADRCST.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2675 lines, 0.12 seconds, 7124 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_ADRCST.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTCP\ACBr_TCP.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTCP\ACBr_TCP.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+195814 lines, 0.81 seconds, 940580 bytes code, 2256 bytes data.
+Compilation success
+Pacote "ACBr_TCP.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTCP\DCLACBr_TCP.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTCP\DCLACBr_TCP.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+6548 lines, 0.23 seconds, 31612 bytes code, 192 bytes data.
+Compilation success
+Pacote "DCLACBr_TCP.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTCP\ACBr_MTER.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTCP\ACBr_MTER.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+18038 lines, 0.27 seconds, 82540 bytes code, 204 bytes data.
+Compilation success
+Pacote "ACBr_MTER.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTCP\DCLACBr_MTER.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTCP\DCLACBr_MTER.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+106 lines, 0.19 seconds, 18904 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_MTER.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrBaaS\ACBrBaaS.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrBaaS\ACBrBaaS.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+40567 lines, 0.28 seconds, 421232 bytes code, 216 bytes data.
+Compilation success
+Pacote "ACBrBaaS.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrBaaS\DCLACBrBaaS.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrBaaS\DCLACBrBaaS.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+265 lines, 0.20 seconds, 11340 bytes code, 180 bytes data.
+Compilation success
+Pacote "DCLACBrBaaS.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrPIXCD\ACBr_PIXCD.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrPIXCD\ACBr_PIXCD.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+175297 lines, 0.73 seconds, 793456 bytes code, 468 bytes data.
+Compilation success
+Pacote "ACBr_PIXCD.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrPIXCD\DCLACBr_PIXCD.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrPIXCD\DCLACBr_PIXCD.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+5651 lines, 0.19 seconds, 14476 bytes code, 192 bytes data.
+Compilation success
+Pacote "DCLACBr_PIXCD.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrIntegrador\ACBr_Integrador.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrIntegrador\ACBr_Integrador.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+10021 lines, 0.19 seconds, 49296 bytes code, 192 bytes data.
+Compilation success
+Pacote "ACBr_Integrador.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrIntegrador\DCLACBr_Integrador.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrIntegrador\DCLACBr_Integrador.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2692 lines, 0.17 seconds, 7260 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_Integrador.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBr_DFeComum.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBr_DFeComum.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+118024 lines, 0.36 seconds, 463300 bytes code, 908 bytes data.
+Compilation success
+Pacote "ACBr_DFeComum.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\DCLACBr_DFeComum.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\DCLACBr_DFeComum.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2705 lines, 0.19 seconds, 9356 bytes code, 180 bytes data.
+Compilation success
+Pacote "DCLACBr_DFeComum.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrBoleto\ACBr_Boleto.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrBoleto\ACBr_Boleto.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+406392 lines, 0.80 seconds, 3105676 bytes code, 4528 bytes data.
+Compilation success
+Pacote "ACBr_Boleto.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrBoleto\DCLACBr_Boleto.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrBoleto\DCLACBr_Boleto.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2671 lines, 0.17 seconds, 8980 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_Boleto.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrPagFor\ACBr_PagFor.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrPagFor\ACBr_PagFor.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+169595 lines, 0.80 seconds, 502636 bytes code, 404 bytes data.
+Compilation success
+Pacote "ACBr_PagFor.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrPagFor\DCLACBr_PagFor.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrPagFor\DCLACBr_PagFor.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2741 lines, 0.20 seconds, 9636 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_PagFor.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDebitoAutomatico\ACBr_DebitoAutomatico.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDebitoAutomatico\ACBr_DebitoAutomatico.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+77990 lines, 0.44 seconds, 161664 bytes code, 288 bytes data.
+Compilation success
+Pacote "ACBr_DebitoAutomatico.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDebitoAutomatico\DCLACBr_DebitoAutomatico.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDebitoAutomatico\DCLACBr_DebitoAutomatico.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2741 lines, 0.22 seconds, 9432 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_DebitoAutomatico.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFe\ACBr_NFe.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFe\ACBr_NFe.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+125772 lines, 0.41 seconds, 1186500 bytes code, 3688 bytes data.
+Compilation success
+Pacote "ACBr_NFe.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFe\DCLACBr_NFe.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFe\DCLACBr_NFe.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2728 lines, 0.22 seconds, 10724 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_NFe.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFe\ACBrECFVirtualNFCe\ACBr_NFCeECFVirtual.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFe\ACBrECFVirtualNFCe\ACBr_NFCeECFVirtual.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+3670 lines, 0.22 seconds, 37040 bytes code, 176 bytes data.
+Compilation success
+Pacote "ACBr_NFCeECFVirtual.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFe\ACBrECFVirtualNFCe\DCLACBr_NFCeECFVirtual.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFe\ACBrECFVirtualNFCe\DCLACBr_NFCeECFVirtual.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2637 lines, 0.22 seconds, 20076 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_NFCeECFVirtual.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrCTe\ACBr_CTe.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrCTe\ACBr_CTe.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+92726 lines, 0.34 seconds, 817488 bytes code, 3360 bytes data.
+Compilation success
+Pacote "ACBr_CTe.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrCTe\DCLACBr_CTe.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrCTe\DCLACBr_CTe.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2728 lines, 0.20 seconds, 10668 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_CTe.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFSeX\ACBr_NFSeX.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFSeX\ACBr_NFSeX.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+1420560 lines, 2.33 seconds, 5275940 bytes code, 16036 bytes data.
+Compilation success
+Pacote "ACBr_NFSeX.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFSeX\DCLACBr_NFSeX.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFSeX\DCLACBr_NFSeX.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2750 lines, 0.25 seconds, 13948 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_NFSeX.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFCom\ACBr_NFCom.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFCom\ACBr_NFCom.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+58863 lines, 0.39 seconds, 265404 bytes code, 1204 bytes data.
+Compilation success
+Pacote "ACBr_NFCom.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFCom\DCLACBr_NFCom.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFCom\DCLACBr_NFCom.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2756 lines, 0.20 seconds, 10552 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_NFCom.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrMDFe\ACBr_MDFe.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrMDFe\ACBr_MDFe.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+78960 lines, 0.25 seconds, 426424 bytes code, 1724 bytes data.
+Compilation success
+Pacote "ACBr_MDFe.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrMDFe\DCLACBr_MDFe.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrMDFe\DCLACBr_MDFe.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+5333 lines, 0.20 seconds, 10580 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_MDFe.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrGNRE\ACBr_GNRE.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrGNRE\ACBr_GNRE.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+67120 lines, 0.42 seconds, 162560 bytes code, 304 bytes data.
+Compilation success
+Pacote "ACBr_GNRE.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrGNRE\DCLACBr_GNRE.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrGNRE\DCLACBr_GNRE.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2758 lines, 0.20 seconds, 10336 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_GNRE.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBreSocial\ACBre_Social.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBreSocial\ACBre_Social.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+270715 lines, 1.17 seconds, 1425248 bytes code, 4972 bytes data.
+Compilation success
+Pacote "ACBre_Social.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBreSocial\DCLACBre_Social.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBreSocial\DCLACBre_Social.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+5346 lines, 0.23 seconds, 10780 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBre_Social.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrReinf\ACBr_Reinf.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrReinf\ACBr_Reinf.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+125741 lines, 0.66 seconds, 685168 bytes code, 760 bytes data.
+Compilation success
+Pacote "ACBr_Reinf.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrReinf\DCLACBr_Reinf.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrReinf\DCLACBr_Reinf.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+5318 lines, 0.22 seconds, 10368 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_Reinf.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrSAT\ACBr_SAT.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrSAT\ACBr_SAT.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+53344 lines, 0.38 seconds, 279548 bytes code, 596 bytes data.
+Compilation success
+Pacote "ACBr_SAT.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrSAT\DCLACBr_SAT.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrSAT\DCLACBr_SAT.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2686 lines, 0.16 seconds, 7936 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_SAT.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrSAT\ACBrECFVirtualSAT\ACBr_SATECFVirtual.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrSAT\ACBrECFVirtualSAT\ACBr_SATECFVirtual.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+3310 lines, 0.23 seconds, 30348 bytes code, 176 bytes data.
+Compilation success
+Pacote "ACBr_SATECFVirtual.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrSAT\ACBrECFVirtualSAT\DCLACBr_SATECFVirtual.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrSAT\ACBrECFVirtualSAT\DCLACBr_SATECFVirtual.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+61 lines, 0.20 seconds, 19804 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_SATECFVirtual.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrSATWS\ACBr_SATWS.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrSATWS\ACBr_SATWS.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+13740 lines, 0.19 seconds, 32968 bytes code, 192 bytes data.
+Compilation success
+Pacote "ACBr_SATWS.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrSATWS\DCLACBr_SATWS.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrSATWS\DCLACBr_SATWS.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2697 lines, 0.20 seconds, 9824 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_SATWS.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrBlocoX\ACBr_BlocoX.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrBlocoX\ACBr_BlocoX.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+24608 lines, 0.23 seconds, 99344 bytes code, 204 bytes data.
+Compilation success
+Pacote "ACBr_BlocoX.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrBlocoX\DCLACBr_BlocoX.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrBlocoX\DCLACBr_BlocoX.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2702 lines, 0.20 seconds, 9916 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_BlocoX.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrPAFNFCe\ACBr_PAFNFCe.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrPAFNFCe\ACBr_PAFNFCe.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+10878 lines, 0.17 seconds, 18780 bytes code, 184 bytes data.
+Compilation success
+Pacote "ACBr_PAFNFCe.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrPAFNFCe\DCLACBr_PAFNFCe.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrPAFNFCe\DCLACBr_PAFNFCe.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2698 lines, 0.20 seconds, 9780 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_PAFNFCe.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrBPe\ACBr_BPe.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrBPe\ACBr_BPe.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+58463 lines, 0.39 seconds, 292328 bytes code, 1696 bytes data.
+Compilation success
+Pacote "ACBr_BPe.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrBPe\DCLACBr_BPe.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrBPe\DCLACBr_BPe.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2729 lines, 0.22 seconds, 10540 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_BPe.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrDCe\ACBr_DCe.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrDCe\ACBr_DCe.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+54909 lines, 0.38 seconds, 173132 bytes code, 572 bytes data.
+Compilation success
+Pacote "ACBr_DCe.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrDCe\DCLACBr_DCe.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrDCe\DCLACBr_DCe.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+5333 lines, 0.22 seconds, 10500 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_DCe.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrANe\ACBr_ANe.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrANe\ACBr_ANe.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+66168 lines, 0.45 seconds, 111184 bytes code, 340 bytes data.
+Compilation success
+Pacote "ACBr_ANe.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrANe\DCLACBr_ANe.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrANe\DCLACBr_ANe.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2731 lines, 0.22 seconds, 10404 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_ANe.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrCIOT\ACBr_CIOT.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrCIOT\ACBr_CIOT.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+55759 lines, 0.38 seconds, 412588 bytes code, 1044 bytes data.
+Compilation success
+Pacote "ACBr_CIOT.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrCIOT\DCLACBr_CIOT.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrCIOT\DCLACBr_CIOT.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+5335 lines, 0.20 seconds, 10320 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_CIOT.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrONE\ACBr_ONE.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrONE\ACBr_ONE.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+45700 lines, 0.33 seconds, 80568 bytes code, 352 bytes data.
+Compilation success
+Pacote "ACBr_ONE.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrONE\DCLACBr_ONE.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrONE\DCLACBr_ONE.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+5330 lines, 0.22 seconds, 10364 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_ONE.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNF3e\ACBr_NF3e.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNF3e\ACBr_NF3e.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+62801 lines, 0.41 seconds, 369284 bytes code, 1612 bytes data.
+Compilation success
+Pacote "ACBr_NF3e.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNF3e\DCLACBr_NF3e.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNF3e\DCLACBr_NF3e.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2758 lines, 0.22 seconds, 10644 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_NF3e.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrGTIN\ACBr_GTIN.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrGTIN\ACBr_GTIN.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+22090 lines, 0.25 seconds, 25756 bytes code, 228 bytes data.
+Compilation success
+Pacote "ACBr_GTIN.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrGTIN\DCLACBr_GTIN.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrGTIN\DCLACBr_GTIN.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+5365 lines, 0.20 seconds, 11236 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_GTIN.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFGas\ACBr_NFGas.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFGas\ACBr_NFGas.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+61612 lines, 0.42 seconds, 299352 bytes code, 836 bytes data.
+Compilation success
+Pacote "ACBr_NFGas.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFGas\DCLACBr_NFGas.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFGas\DCLACBr_NFGas.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2758 lines, 0.22 seconds, 10632 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_NFGas.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFAg\ACBr_NFAg.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFAg\ACBr_NFAg.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+61281 lines, 0.41 seconds, 259620 bytes code, 856 bytes data.
+Compilation success
+Pacote "ACBr_NFAg.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFAg\DCLACBr_NFAg.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFAg\DCLACBr_NFAg.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2758 lines, 0.20 seconds, 10628 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_NFAg.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFeABI\ACBr_NFeABI.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFeABI\ACBr_NFeABI.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+60500 lines, 0.41 seconds, 253128 bytes code, 936 bytes data.
+Compilation success
+Pacote "ACBr_NFeABI.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFeABI\DCLACBr_NFeABI.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFeABI\DCLACBr_NFeABI.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+5342 lines, 0.20 seconds, 10568 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_NFeABI.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrDeRE\ACBr_DeRE.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrDeRE\ACBr_DeRE.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+346267 lines, 1.55 seconds, 553616 bytes code, 2584 bytes data.
+Compilation success
+Pacote "ACBr_DeRE.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrDeRE\DCLACBr_DeRE.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrDeRE\DCLACBr_DeRE.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+5326 lines, 0.23 seconds, 12808 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_DeRE.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTEFD\ACBr_TEFD.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTEFD\ACBr_TEFD.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+219683 lines, 1.05 seconds, 1141164 bytes code, 812 bytes data.
+Compilation success
+Pacote "ACBr_TEFD.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTEFD\DCLACBr_TEFD.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTEFD\DCLACBr_TEFD.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+5255 lines, 0.16 seconds, 8016 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_TEFD.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrOFX\ACBr_OFX.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrOFX\ACBr_OFX.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+3013 lines, 0.14 seconds, 13800 bytes code, 176 bytes data.
+Compilation success
+Pacote "ACBr_OFX.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrOFX\DCLACBr_OFX.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrOFX\DCLACBr_OFX.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2676 lines, 0.16 seconds, 6984 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_OFX.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrOpenDelivery\ACBr_OpenDelivery.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrOpenDelivery\ACBr_OpenDelivery.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+35754 lines, 0.36 seconds, 188896 bytes code, 316 bytes data.
+Compilation success
+Pacote "ACBr_OpenDelivery.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrOpenDelivery\DCLACBr_OpenDelivery.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrOpenDelivery\DCLACBr_OpenDelivery.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2713 lines, 0.20 seconds, 9772 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_OpenDelivery.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrAndroid\ACBr_Android.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrAndroid\ACBr_Android.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+15207 lines, 0.38 seconds, 40168 bytes code, 208 bytes data.
+Compilation success
+Pacote "ACBr_Android.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrAndroid\DCLACBr_Android.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrAndroid\DCLACBr_Android.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+15099 lines, 0.25 seconds, 40448 bytes code, 208 bytes data.
+Compilation success
+Pacote "DCLACBr_Android.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrFastReportComum\ACBr_FastReportComum.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrFastReportComum\ACBr_FastReportComum.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2765 lines, 0.31 seconds, 10348 bytes code, 176 bytes data.
+Compilation success
+Pacote "ACBr_FastReportComum.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFe\DANFE\NFe\Fast\ACBr_NFeDanfeFR.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFe\DANFE\NFe\Fast\ACBr_NFeDanfeFR.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+8654 lines, 0.28 seconds, 86332 bytes code, 180 bytes data.
+Compilation success
+Pacote "ACBr_NFeDanfeFR.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFe\DANFE\NFe\Fast\DCLACBr_NFeDanfeFR.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFe\DANFE\NFe\Fast\DCLACBr_NFeDanfeFR.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2716 lines, 0.30 seconds, 15348 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_NFeDanfeFR.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrCTe\DACTE\Fast\ACBr_CTeDacteFR.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrCTe\DACTE\Fast\ACBr_CTeDacteFR.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+6214 lines, 0.25 seconds, 94532 bytes code, 180 bytes data.
+Compilation success
+Pacote "ACBr_CTeDacteFR.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrCTe\DACTE\Fast\DCLACBr_CTeDacteFR.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrCTe\DACTE\Fast\DCLACBr_CTeDacteFR.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2702 lines, 0.28 seconds, 14992 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_CTeDacteFR.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFSeX\DANFSE\Fast\ACBr_NFSeXDanfseFR.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFSeX\DANFSE\Fast\ACBr_NFSeXDanfseFR.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+4901 lines, 0.31 seconds, 78184 bytes code, 176 bytes data.
+Compilation success
+Pacote "ACBr_NFSeXDanfseFR.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFSeX\DANFSE\Fast\DCLACBr_NFSeXDanfseFR.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFSeX\DANFSE\Fast\DCLACBr_NFSeXDanfseFR.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2705 lines, 0.33 seconds, 18448 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_NFSeXDanfseFR.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrBoleto\FC\Fast\ACBr_BoletoFR.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrBoleto\FC\Fast\ACBr_BoletoFR.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+3433 lines, 0.27 seconds, 33460 bytes code, 176 bytes data.
+Compilation success
+Pacote "ACBr_BoletoFR.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrBoleto\FC\Fast\DCLACBr_BoletoFR.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrBoleto\FC\Fast\DCLACBr_BoletoFR.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2701 lines, 0.30 seconds, 15908 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_BoletoFR.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrMDFe\DAMDFE\Fast\ACBr_MDFeDamdfeFR.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrMDFe\DAMDFE\Fast\ACBr_MDFeDamdfeFR.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+4531 lines, 0.25 seconds, 53132 bytes code, 176 bytes data.
+Compilation success
+Pacote "ACBr_MDFeDamdfeFR.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrMDFe\DAMDFE\Fast\DCLACBr_MDFeDamdfeFR.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrMDFe\DAMDFE\Fast\DCLACBr_MDFeDamdfeFR.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2706 lines, 0.27 seconds, 14960 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_MDFeDamdfeFR.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrSAT\Extrato\Fast\ACBr_SATExtratoFR.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrSAT\Extrato\Fast\ACBr_SATExtratoFR.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+3683 lines, 0.25 seconds, 32012 bytes code, 176 bytes data.
+Compilation success
+Pacote "ACBr_SATExtratoFR.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrSAT\Extrato\Fast\DCLACBr_SATExtratoFR.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrSAT\Extrato\Fast\DCLACBr_SATExtratoFR.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2675 lines, 0.25 seconds, 12800 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_SATExtratoFR.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrGNRE\GNRE\Fast\ACBr_GNREGuiaFR.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrGNRE\GNRE\Fast\ACBr_GNREGuiaFR.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+5862 lines, 0.27 seconds, 24300 bytes code, 184 bytes data.
+Compilation success
+Pacote "ACBr_GNREGuiaFR.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrGNRE\GNRE\Fast\DCLACBr_GNREGuiaFR.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrGNRE\GNRE\Fast\DCLACBr_GNREGuiaFR.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2742 lines, 0.28 seconds, 14884 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_GNREGuiaFR.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrBPe\DABPE\Fast\ACBr_BPeDabpeFR.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrBPe\DABPE\Fast\ACBr_BPeDabpeFR.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+3801 lines, 0.25 seconds, 33040 bytes code, 176 bytes data.
+Compilation success
+Pacote "ACBr_BPeDabpeFR.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrBPe\DABPE\Fast\DCLACBr_BPeDabpeFR.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrBPe\DABPE\Fast\DCLACBr_BPeDabpeFR.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2728 lines, 0.27 seconds, 14848 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_BPeDabpeFR.dpk" compilado com sucesso.
+
+COMPILANDO OS PACOTES Win32 em Debug...
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\synapse\ACBr_synapse.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\synapse\ACBr_synapse.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+44712 lines, 0.27 seconds, 384172 bytes code, 29436 bytes data.
+Compilation success
+Pacote "ACBr_synapse.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrComum\ACBr_Comum.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrComum\ACBr_Comum.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+96360 lines, 0.41 seconds, 586776 bytes code, 19852 bytes data.
+Compilation success
+Pacote "ACBr_Comum.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrComum\DCLACBr_Comum.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrComum\DCLACBr_Comum.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2874 lines, 0.25 seconds, 12500 bytes code, 192 bytes data.
+Compilation success
+Pacote "DCLACBr_Comum.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrOpenSSL\ACBr_OpenSSL.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrOpenSSL\ACBr_OpenSSL.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+18195 lines, 0.22 seconds, 130924 bytes code, 1764 bytes data.
+Compilation success
+Pacote "ACBr_OpenSSL.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrOpenSSL\DCLACBr_OpenSSL.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrOpenSSL\DCLACBr_OpenSSL.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+105 lines, 0.20 seconds, 7152 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_OpenSSL.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrLibXML2\ACBr_LibXML2.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrLibXML2\ACBr_LibXML2.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+7832 lines, 0.20 seconds, 42772 bytes code, 432 bytes data.
+Compilation success
+Pacote "ACBr_LibXML2.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDiversos\ACBr_Diversos.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDiversos\ACBr_Diversos.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+50159 lines, 0.33 seconds, 292008 bytes code, 8796 bytes data.
+Compilation success
+Pacote "ACBr_Diversos.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDiversos\DCLACBr_Diversos.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDiversos\DCLACBr_Diversos.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2732 lines, 0.25 seconds, 10032 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_Diversos.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\PCNComum\ACBr_PCNComum.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\PCNComum\ACBr_PCNComum.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+42649 lines, 0.27 seconds, 192796 bytes code, 1516 bytes data.
+Compilation success
+Pacote "ACBr_PCNComum.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrSerial\ACBr_Serial.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrSerial\ACBr_Serial.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+452415 lines, 1.05 seconds, 2389980 bytes code, 3756 bytes data.
+Compilation success
+Pacote "ACBr_Serial.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrSerial\DCLACBr_Serial.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrSerial\DCLACBr_Serial.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+11006 lines, 0.34 seconds, 29060 bytes code, 188 bytes data.
+Compilation success
+Pacote "DCLACBr_Serial.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBr_TXTComum.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBr_TXTComum.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+6756 lines, 0.33 seconds, 197360 bytes code, 27132 bytes data.
+Compilation success
+Pacote "ACBr_TXTComum.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrConvenio115\ACBr_Convenio115.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrConvenio115\ACBr_Convenio115.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+3862 lines, 0.22 seconds, 41140 bytes code, 300 bytes data.
+Compilation success
+Pacote "ACBr_Convenio115.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrConvenio115\DCLACBr_Convenio115.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrConvenio115\DCLACBr_Convenio115.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2642 lines, 0.20 seconds, 7140 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_Convenio115.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrLFD\ACBr_LFD.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrLFD\ACBr_LFD.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+23366 lines, 0.28 seconds, 350812 bytes code, 380 bytes data.
+Compilation success
+Pacote "ACBr_LFD.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrLFD\DCLACBr_LFD.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrLFD\DCLACBr_LFD.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2645 lines, 0.22 seconds, 7428 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_LFD.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrEDI\ACBr_EDI.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrEDI\ACBr_EDI.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+22375 lines, 0.25 seconds, 204152 bytes code, 200 bytes data.
+Compilation success
+Pacote "ACBr_EDI.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrEDI\DCLACBr_EDI.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrEDI\DCLACBr_EDI.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2675 lines, 0.22 seconds, 7192 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_EDI.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrPAF\ACBr_PAF.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrPAF\ACBr_PAF.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+58584 lines, 0.30 seconds, 171536 bytes code, 352 bytes data.
+Compilation success
+Pacote "ACBr_PAF.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrPAF\DCLACBr_PAF.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrPAF\DCLACBr_PAF.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2643 lines, 0.20 seconds, 7492 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_PAF.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrSEF2\ACBr_SEF2.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrSEF2\ACBr_SEF2.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+44116 lines, 0.25 seconds, 229136 bytes code, 224 bytes data.
+Compilation success
+Pacote "ACBr_SEF2.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrSEF2\DCLACBr_SEF2.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrSEF2\DCLACBr_SEF2.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2642 lines, 0.22 seconds, 7204 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_SEF2.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrSintegra\ACBr_Sintegra.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrSintegra\ACBr_Sintegra.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+6596 lines, 0.19 seconds, 101184 bytes code, 176 bytes data.
+Compilation success
+Pacote "ACBr_Sintegra.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrSintegra\DCLACBr_Sintegra.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrSintegra\DCLACBr_Sintegra.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+101 lines, 0.20 seconds, 7008 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_Sintegra.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrSPED\ACBr_SPED.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrSPED\ACBr_SPED.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+236783 lines, 0.56 seconds, 1777028 bytes code, 720 bytes data.
+Compilation success
+Pacote "ACBr_SPED.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrSPED\DCLACBr_SPED.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrSPED\DCLACBr_SPED.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+69 lines, 0.23 seconds, 7872 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_SPED.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrSPED\Importar\ACBr_SPEDImportar.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrSPED\Importar\ACBr_SPEDImportar.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+7859 lines, 0.23 seconds, 134916 bytes code, 260 bytes data.
+Compilation success
+Pacote "ACBr_SPEDImportar.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrSPED\Importar\DCLACBr_SPEDImportar.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrSPED\Importar\DCLACBr_SPEDImportar.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2643 lines, 0.20 seconds, 7664 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_SPEDImportar.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrDeSTDA\ACBr_DeSTDA.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrDeSTDA\ACBr_DeSTDA.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+3338 lines, 0.20 seconds, 58792 bytes code, 212 bytes data.
+Compilation success
+Pacote "ACBr_DeSTDA.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrDeSTDA\DCLACBr_DeSTDA.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrDeSTDA\DCLACBr_DeSTDA.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+94 lines, 0.20 seconds, 7144 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_DeSTDA.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrPonto\ACBr_Ponto.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrPonto\ACBr_Ponto.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+13584 lines, 0.20 seconds, 67104 bytes code, 284 bytes data.
+Compilation success
+Pacote "ACBr_Ponto.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrPonto\DCLACBr_Ponto.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrPonto\DCLACBr_Ponto.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2670 lines, 0.20 seconds, 7176 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_Ponto.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrLCDPR\ACBr_LCDPR.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrLCDPR\ACBr_LCDPR.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2510 lines, 0.22 seconds, 39400 bytes code, 236 bytes data.
+Compilation success
+Pacote "ACBr_LCDPR.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrLCDPR\DCLACBr_LCDPR.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrLCDPR\DCLACBr_LCDPR.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+91 lines, 0.19 seconds, 7128 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_LCDPR.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrADRCST\ACBr_ADRCST.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrADRCST\ACBr_ADRCST.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+26895 lines, 0.23 seconds, 71428 bytes code, 208 bytes data.
+Compilation success
+Pacote "ACBr_ADRCST.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrADRCST\DCLACBr_ADRCST.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrADRCST\DCLACBr_ADRCST.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2675 lines, 0.20 seconds, 7144 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_ADRCST.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTCP\ACBr_TCP.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTCP\ACBr_TCP.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+195814 lines, 0.70 seconds, 1018028 bytes code, 2256 bytes data.
+Compilation success
+Pacote "ACBr_TCP.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTCP\DCLACBr_TCP.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTCP\DCLACBr_TCP.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+6548 lines, 0.30 seconds, 33668 bytes code, 192 bytes data.
+Compilation success
+Pacote "DCLACBr_TCP.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTCP\ACBr_MTER.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTCP\ACBr_MTER.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+18038 lines, 0.30 seconds, 89548 bytes code, 204 bytes data.
+Compilation success
+Pacote "ACBr_MTER.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTCP\DCLACBr_MTER.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTCP\DCLACBr_MTER.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+106 lines, 0.27 seconds, 18924 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_MTER.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrBaaS\ACBrBaaS.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrBaaS\ACBrBaaS.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+40567 lines, 0.25 seconds, 459956 bytes code, 216 bytes data.
+Compilation success
+Pacote "ACBrBaaS.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrBaaS\DCLACBrBaaS.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrBaaS\DCLACBrBaaS.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+265 lines, 0.25 seconds, 11472 bytes code, 180 bytes data.
+Compilation success
+Pacote "DCLACBrBaaS.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrPIXCD\ACBr_PIXCD.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrPIXCD\ACBr_PIXCD.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+175297 lines, 0.45 seconds, 861068 bytes code, 468 bytes data.
+Compilation success
+Pacote "ACBr_PIXCD.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrPIXCD\DCLACBr_PIXCD.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrPIXCD\DCLACBr_PIXCD.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+5651 lines, 0.22 seconds, 14692 bytes code, 192 bytes data.
+Compilation success
+Pacote "DCLACBr_PIXCD.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrIntegrador\ACBr_Integrador.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrIntegrador\ACBr_Integrador.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+10021 lines, 0.22 seconds, 51496 bytes code, 192 bytes data.
+Compilation success
+Pacote "ACBr_Integrador.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrIntegrador\DCLACBr_Integrador.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrIntegrador\DCLACBr_Integrador.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2692 lines, 0.22 seconds, 7284 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_Integrador.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBr_DFeComum.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBr_DFeComum.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+118024 lines, 0.41 seconds, 463316 bytes code, 908 bytes data.
+Compilation success
+Pacote "ACBr_DFeComum.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\DCLACBr_DFeComum.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\DCLACBr_DFeComum.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2705 lines, 0.25 seconds, 9388 bytes code, 180 bytes data.
+Compilation success
+Pacote "DCLACBr_DFeComum.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrBoleto\ACBr_Boleto.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrBoleto\ACBr_Boleto.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+406392 lines, 0.83 seconds, 3232184 bytes code, 4528 bytes data.
+Compilation success
+Pacote "ACBr_Boleto.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrBoleto\DCLACBr_Boleto.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrBoleto\DCLACBr_Boleto.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2671 lines, 0.23 seconds, 9016 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_Boleto.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrPagFor\ACBr_PagFor.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrPagFor\ACBr_PagFor.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+169595 lines, 0.41 seconds, 530856 bytes code, 404 bytes data.
+Compilation success
+Pacote "ACBr_PagFor.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrPagFor\DCLACBr_PagFor.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrPagFor\DCLACBr_PagFor.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2741 lines, 0.28 seconds, 9660 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_PagFor.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDebitoAutomatico\ACBr_DebitoAutomatico.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDebitoAutomatico\ACBr_DebitoAutomatico.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+77990 lines, 0.30 seconds, 165496 bytes code, 288 bytes data.
+Compilation success
+Pacote "ACBr_DebitoAutomatico.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDebitoAutomatico\DCLACBr_DebitoAutomatico.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDebitoAutomatico\DCLACBr_DebitoAutomatico.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2741 lines, 0.28 seconds, 9456 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_DebitoAutomatico.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFe\ACBr_NFe.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFe\ACBr_NFe.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+125772 lines, 0.42 seconds, 1253492 bytes code, 3688 bytes data.
+Compilation success
+Pacote "ACBr_NFe.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFe\DCLACBr_NFe.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFe\DCLACBr_NFe.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2728 lines, 0.27 seconds, 10744 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_NFe.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFe\ACBrECFVirtualNFCe\ACBr_NFCeECFVirtual.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFe\ACBrECFVirtualNFCe\ACBr_NFCeECFVirtual.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+3670 lines, 0.34 seconds, 39192 bytes code, 176 bytes data.
+Compilation success
+Pacote "ACBr_NFCeECFVirtual.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFe\ACBrECFVirtualNFCe\DCLACBr_NFCeECFVirtual.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFe\ACBrECFVirtualNFCe\DCLACBr_NFCeECFVirtual.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2637 lines, 0.31 seconds, 20096 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_NFCeECFVirtual.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrCTe\ACBr_CTe.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrCTe\ACBr_CTe.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+92726 lines, 0.38 seconds, 865228 bytes code, 3360 bytes data.
+Compilation success
+Pacote "ACBr_CTe.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrCTe\DCLACBr_CTe.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrCTe\DCLACBr_CTe.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2728 lines, 0.28 seconds, 10688 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_CTe.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFSeX\ACBr_NFSeX.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFSeX\ACBr_NFSeX.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+1420560 lines, 2.20 seconds, 5521784 bytes code, 16036 bytes data.
+Compilation success
+Pacote "ACBr_NFSeX.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFSeX\DCLACBr_NFSeX.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFSeX\DCLACBr_NFSeX.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2750 lines, 0.33 seconds, 13968 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_NFSeX.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFCom\ACBr_NFCom.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFCom\ACBr_NFCom.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+58863 lines, 0.31 seconds, 283816 bytes code, 1204 bytes data.
+Compilation success
+Pacote "ACBr_NFCom.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFCom\DCLACBr_NFCom.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFCom\DCLACBr_NFCom.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2756 lines, 0.27 seconds, 10572 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_NFCom.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrMDFe\ACBr_MDFe.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrMDFe\ACBr_MDFe.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+78960 lines, 0.33 seconds, 452064 bytes code, 1724 bytes data.
+Compilation success
+Pacote "ACBr_MDFe.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrMDFe\DCLACBr_MDFe.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrMDFe\DCLACBr_MDFe.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+5333 lines, 0.28 seconds, 10600 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_MDFe.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrGNRE\ACBr_GNRE.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrGNRE\ACBr_GNRE.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+67120 lines, 0.30 seconds, 172056 bytes code, 304 bytes data.
+Compilation success
+Pacote "ACBr_GNRE.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrGNRE\DCLACBr_GNRE.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrGNRE\DCLACBr_GNRE.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2758 lines, 0.27 seconds, 10356 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_GNRE.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBreSocial\ACBre_Social.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBreSocial\ACBre_Social.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+270715 lines, 0.59 seconds, 1512776 bytes code, 4972 bytes data.
+Compilation success
+Pacote "ACBre_Social.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBreSocial\DCLACBre_Social.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBreSocial\DCLACBre_Social.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+5346 lines, 0.28 seconds, 10800 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBre_Social.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrReinf\ACBr_Reinf.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrReinf\ACBr_Reinf.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+125741 lines, 0.39 seconds, 734380 bytes code, 760 bytes data.
+Compilation success
+Pacote "ACBr_Reinf.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrReinf\DCLACBr_Reinf.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrReinf\DCLACBr_Reinf.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+5318 lines, 0.27 seconds, 10388 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_Reinf.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrSAT\ACBr_SAT.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrSAT\ACBr_SAT.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+53344 lines, 0.28 seconds, 290596 bytes code, 596 bytes data.
+Compilation success
+Pacote "ACBr_SAT.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrSAT\DCLACBr_SAT.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrSAT\DCLACBr_SAT.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2686 lines, 0.20 seconds, 7956 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_SAT.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrSAT\ACBrECFVirtualSAT\ACBr_SATECFVirtual.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrSAT\ACBrECFVirtualSAT\ACBr_SATECFVirtual.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+3310 lines, 0.28 seconds, 31348 bytes code, 176 bytes data.
+Compilation success
+Pacote "ACBr_SATECFVirtual.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrSAT\ACBrECFVirtualSAT\DCLACBr_SATECFVirtual.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrSAT\ACBrECFVirtualSAT\DCLACBr_SATECFVirtual.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+61 lines, 0.27 seconds, 19824 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_SATECFVirtual.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrSATWS\ACBr_SATWS.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrSATWS\ACBr_SATWS.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+13740 lines, 0.23 seconds, 35700 bytes code, 192 bytes data.
+Compilation success
+Pacote "ACBr_SATWS.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrSATWS\DCLACBr_SATWS.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrSATWS\DCLACBr_SATWS.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2697 lines, 0.31 seconds, 9848 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_SATWS.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrBlocoX\ACBr_BlocoX.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrBlocoX\ACBr_BlocoX.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+24608 lines, 0.27 seconds, 104828 bytes code, 204 bytes data.
+Compilation success
+Pacote "ACBr_BlocoX.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrBlocoX\DCLACBr_BlocoX.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrBlocoX\DCLACBr_BlocoX.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2702 lines, 0.28 seconds, 9936 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_BlocoX.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrPAFNFCe\ACBr_PAFNFCe.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrPAFNFCe\ACBr_PAFNFCe.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+10878 lines, 0.22 seconds, 19176 bytes code, 184 bytes data.
+Compilation success
+Pacote "ACBr_PAFNFCe.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrPAFNFCe\DCLACBr_PAFNFCe.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrPAFNFCe\DCLACBr_PAFNFCe.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2698 lines, 0.27 seconds, 9804 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_PAFNFCe.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrBPe\ACBr_BPe.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrBPe\ACBr_BPe.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+58463 lines, 0.28 seconds, 309920 bytes code, 1696 bytes data.
+Compilation success
+Pacote "ACBr_BPe.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrBPe\DCLACBr_BPe.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrBPe\DCLACBr_BPe.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2729 lines, 0.28 seconds, 10560 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_BPe.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrDCe\ACBr_DCe.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrDCe\ACBr_DCe.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+54909 lines, 0.30 seconds, 185516 bytes code, 572 bytes data.
+Compilation success
+Pacote "ACBr_DCe.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrDCe\DCLACBr_DCe.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrDCe\DCLACBr_DCe.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+5333 lines, 0.27 seconds, 10520 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_DCe.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrANe\ACBr_ANe.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrANe\ACBr_ANe.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+66168 lines, 0.30 seconds, 117804 bytes code, 340 bytes data.
+Compilation success
+Pacote "ACBr_ANe.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrANe\DCLACBr_ANe.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrANe\DCLACBr_ANe.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2731 lines, 0.27 seconds, 10428 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_ANe.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrCIOT\ACBr_CIOT.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrCIOT\ACBr_CIOT.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+55759 lines, 0.28 seconds, 432624 bytes code, 1044 bytes data.
+Compilation success
+Pacote "ACBr_CIOT.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrCIOT\DCLACBr_CIOT.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrCIOT\DCLACBr_CIOT.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+5335 lines, 0.27 seconds, 10340 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_CIOT.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrONE\ACBr_ONE.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrONE\ACBr_ONE.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+45700 lines, 0.28 seconds, 85396 bytes code, 352 bytes data.
+Compilation success
+Pacote "ACBr_ONE.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrONE\DCLACBr_ONE.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrONE\DCLACBr_ONE.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+5330 lines, 0.28 seconds, 10388 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_ONE.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNF3e\ACBr_NF3e.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNF3e\ACBr_NF3e.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+62801 lines, 0.31 seconds, 393460 bytes code, 1612 bytes data.
+Compilation success
+Pacote "ACBr_NF3e.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNF3e\DCLACBr_NF3e.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNF3e\DCLACBr_NF3e.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2758 lines, 0.27 seconds, 10664 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_NF3e.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrGTIN\ACBr_GTIN.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrGTIN\ACBr_GTIN.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+22090 lines, 0.23 seconds, 27100 bytes code, 228 bytes data.
+Compilation success
+Pacote "ACBr_GTIN.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrGTIN\DCLACBr_GTIN.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrGTIN\DCLACBr_GTIN.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+5365 lines, 0.27 seconds, 11260 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_GTIN.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFGas\ACBr_NFGas.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFGas\ACBr_NFGas.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+61612 lines, 0.30 seconds, 318048 bytes code, 836 bytes data.
+Compilation success
+Pacote "ACBr_NFGas.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFGas\DCLACBr_NFGas.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFGas\DCLACBr_NFGas.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2758 lines, 0.27 seconds, 10652 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_NFGas.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFAg\ACBr_NFAg.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFAg\ACBr_NFAg.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+61281 lines, 0.31 seconds, 277316 bytes code, 856 bytes data.
+Compilation success
+Pacote "ACBr_NFAg.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFAg\DCLACBr_NFAg.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFAg\DCLACBr_NFAg.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2758 lines, 0.28 seconds, 10648 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_NFAg.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFeABI\ACBr_NFeABI.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFeABI\ACBr_NFeABI.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+60500 lines, 0.30 seconds, 270236 bytes code, 936 bytes data.
+Compilation success
+Pacote "ACBr_NFeABI.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFeABI\DCLACBr_NFeABI.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFeABI\DCLACBr_NFeABI.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+5342 lines, 0.27 seconds, 10588 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_NFeABI.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrDeRE\ACBr_DeRE.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrDeRE\ACBr_DeRE.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+346267 lines, 0.64 seconds, 591044 bytes code, 2584 bytes data.
+Compilation success
+Pacote "ACBr_DeRE.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrDeRE\DCLACBr_DeRE.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrDeRE\DCLACBr_DeRE.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+5326 lines, 0.28 seconds, 12828 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_DeRE.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTEFD\ACBr_TEFD.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTEFD\ACBr_TEFD.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+219683 lines, 0.56 seconds, 1206712 bytes code, 812 bytes data.
+Compilation success
+Pacote "ACBr_TEFD.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTEFD\DCLACBr_TEFD.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTEFD\DCLACBr_TEFD.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+5255 lines, 0.22 seconds, 8044 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_TEFD.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrOFX\ACBr_OFX.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrOFX\ACBr_OFX.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+3013 lines, 0.20 seconds, 13816 bytes code, 176 bytes data.
+Compilation success
+Pacote "ACBr_OFX.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrOFX\DCLACBr_OFX.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrTXT\ACBrOFX\DCLACBr_OFX.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2676 lines, 0.19 seconds, 7004 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_OFX.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrOpenDelivery\ACBr_OpenDelivery.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrOpenDelivery\ACBr_OpenDelivery.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+35754 lines, 0.25 seconds, 188912 bytes code, 316 bytes data.
+Compilation success
+Pacote "ACBr_OpenDelivery.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrOpenDelivery\DCLACBr_OpenDelivery.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrOpenDelivery\DCLACBr_OpenDelivery.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2713 lines, 0.25 seconds, 9800 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_OpenDelivery.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrAndroid\ACBr_Android.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrAndroid\ACBr_Android.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+15207 lines, 0.34 seconds, 44504 bytes code, 208 bytes data.
+Compilation success
+Pacote "ACBr_Android.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrAndroid\DCLACBr_Android.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrAndroid\DCLACBr_Android.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+15099 lines, 0.34 seconds, 44792 bytes code, 208 bytes data.
+Compilation success
+Pacote "DCLACBr_Android.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrFastReportComum\ACBr_FastReportComum.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrFastReportComum\ACBr_FastReportComum.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2765 lines, 0.28 seconds, 10376 bytes code, 176 bytes data.
+Compilation success
+Pacote "ACBr_FastReportComum.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFe\DANFE\NFe\Fast\ACBr_NFeDanfeFR.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFe\DANFE\NFe\Fast\ACBr_NFeDanfeFR.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+8654 lines, 0.34 seconds, 92932 bytes code, 180 bytes data.
+Compilation success
+Pacote "ACBr_NFeDanfeFR.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFe\DANFE\NFe\Fast\DCLACBr_NFeDanfeFR.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFe\DANFE\NFe\Fast\DCLACBr_NFeDanfeFR.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2716 lines, 0.34 seconds, 15396 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_NFeDanfeFR.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrCTe\DACTE\Fast\ACBr_CTeDacteFR.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrCTe\DACTE\Fast\ACBr_CTeDacteFR.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+6214 lines, 0.33 seconds, 100816 bytes code, 180 bytes data.
+Compilation success
+Pacote "ACBr_CTeDacteFR.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrCTe\DACTE\Fast\DCLACBr_CTeDacteFR.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrCTe\DACTE\Fast\DCLACBr_CTeDacteFR.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2702 lines, 0.34 seconds, 15044 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_CTeDacteFR.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFSeX\DANFSE\Fast\ACBr_NFSeXDanfseFR.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFSeX\DANFSE\Fast\ACBr_NFSeXDanfseFR.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+4901 lines, 0.38 seconds, 82156 bytes code, 176 bytes data.
+Compilation success
+Pacote "ACBr_NFSeXDanfseFR.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFSeX\DANFSE\Fast\DCLACBr_NFSeXDanfseFR.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFSeX\DANFSE\Fast\DCLACBr_NFSeXDanfseFR.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2705 lines, 0.39 seconds, 18500 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_NFSeXDanfseFR.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrBoleto\FC\Fast\ACBr_BoletoFR.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrBoleto\FC\Fast\ACBr_BoletoFR.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+3433 lines, 0.33 seconds, 35456 bytes code, 176 bytes data.
+Compilation success
+Pacote "ACBr_BoletoFR.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrBoleto\FC\Fast\DCLACBr_BoletoFR.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrBoleto\FC\Fast\DCLACBr_BoletoFR.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2701 lines, 0.36 seconds, 15976 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_BoletoFR.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrMDFe\DAMDFE\Fast\ACBr_MDFeDamdfeFR.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrMDFe\DAMDFE\Fast\ACBr_MDFeDamdfeFR.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+4531 lines, 0.31 seconds, 56240 bytes code, 176 bytes data.
+Compilation success
+Pacote "ACBr_MDFeDamdfeFR.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrMDFe\DAMDFE\Fast\DCLACBr_MDFeDamdfeFR.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrMDFe\DAMDFE\Fast\DCLACBr_MDFeDamdfeFR.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2706 lines, 0.33 seconds, 15012 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_MDFeDamdfeFR.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrSAT\Extrato\Fast\ACBr_SATExtratoFR.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrSAT\Extrato\Fast\ACBr_SATExtratoFR.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+3683 lines, 0.31 seconds, 33564 bytes code, 176 bytes data.
+Compilation success
+Pacote "ACBr_SATExtratoFR.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrSAT\Extrato\Fast\DCLACBr_SATExtratoFR.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrSAT\Extrato\Fast\DCLACBr_SATExtratoFR.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2675 lines, 0.30 seconds, 12836 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_SATExtratoFR.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrGNRE\GNRE\Fast\ACBr_GNREGuiaFR.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrGNRE\GNRE\Fast\ACBr_GNREGuiaFR.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+5862 lines, 0.31 seconds, 25240 bytes code, 184 bytes data.
+Compilation success
+Pacote "ACBr_GNREGuiaFR.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrGNRE\GNRE\Fast\DCLACBr_GNREGuiaFR.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrGNRE\GNRE\Fast\DCLACBr_GNREGuiaFR.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2742 lines, 0.34 seconds, 14936 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_GNREGuiaFR.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrBPe\DABPE\Fast\ACBr_BPeDabpeFR.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrBPe\DABPE\Fast\ACBr_BPeDabpeFR.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+3801 lines, 0.34 seconds, 34744 bytes code, 176 bytes data.
+Compilation success
+Pacote "ACBr_BPeDabpeFR.dpk" compilado com sucesso.
+Compiling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrBPe\DABPE\Fast\DCLACBr_BPeDabpeFR.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\37.0\bin\dcc32.exe" "D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrBPe\DABPE\Fast\DCLACBr_BPeDabpeFR.dpk"
+Embarcadero Delphi for Win32 compiler version 37.0
+Copyright (c) 1983,2026 Embarcadero Technologies, Inc.
+2728 lines, 0.38 seconds, 14880 bytes code, 176 bytes data.
+Compilation success
+Pacote "DCLACBr_BPeDabpeFR.dpk" compilado com sucesso.
+
+INSTALANDO OS PACOTES NA IDE Win32...
+Cleaning package cache for DCLACBr_Comum.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_Comum.bpl
+Registration ok
+Pacote "ACBr_Comum.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_OpenSSL.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_OpenSSL.bpl
+Registration ok
+Pacote "ACBr_OpenSSL.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_Diversos.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_Diversos.bpl
+Registration ok
+Pacote "ACBr_Diversos.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_Serial.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_Serial.bpl
+Registration ok
+Pacote "ACBr_Serial.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_Convenio115.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_Convenio115.bpl
+Registration ok
+Pacote "ACBr_Convenio115.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_LFD.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_LFD.bpl
+Registration ok
+Pacote "ACBr_LFD.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_EDI.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_EDI.bpl
+Registration ok
+Pacote "ACBr_EDI.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_PAF.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_PAF.bpl
+Registration ok
+Pacote "ACBr_PAF.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_SEF2.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_SEF2.bpl
+Registration ok
+Pacote "ACBr_SEF2.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_Sintegra.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_Sintegra.bpl
+Registration ok
+Pacote "ACBr_Sintegra.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_SPED.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_SPED.bpl
+Registration ok
+Pacote "ACBr_SPED.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_SPEDImportar.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_SPEDImportar.bpl
+Registration ok
+Pacote "ACBr_SPEDImportar.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_DeSTDA.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_DeSTDA.bpl
+Registration ok
+Pacote "ACBr_DeSTDA.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_Ponto.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_Ponto.bpl
+Registration ok
+Pacote "ACBr_Ponto.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_LCDPR.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_LCDPR.bpl
+Registration ok
+Pacote "ACBr_LCDPR.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_ADRCST.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_ADRCST.bpl
+Registration ok
+Pacote "ACBr_ADRCST.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_TCP.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_TCP.bpl
+Registration ok
+Pacote "ACBr_TCP.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_MTER.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_MTER.bpl
+Registration ok
+Pacote "ACBr_MTER.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBrBaaS.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBrBaaS.bpl
+Registration ok
+Pacote "ACBrBaaS.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_PIXCD.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_PIXCD.bpl
+Registration ok
+Pacote "ACBr_PIXCD.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_Integrador.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_Integrador.bpl
+Registration ok
+Pacote "ACBr_Integrador.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_DFeComum.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_DFeComum.bpl
+Registration ok
+Pacote "ACBr_DFeComum.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_Boleto.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_Boleto.bpl
+Registration ok
+Pacote "ACBr_Boleto.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_PagFor.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_PagFor.bpl
+Registration ok
+Pacote "ACBr_PagFor.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_DebitoAutomatico.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_DebitoAutomatico.bpl
+Registration ok
+Pacote "ACBr_DebitoAutomatico.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_NFe.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_NFe.bpl
+Registration ok
+Pacote "ACBr_NFe.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_NFCeECFVirtual.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_NFCeECFVirtual.bpl
+Registration ok
+Pacote "ACBr_NFCeECFVirtual.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_CTe.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_CTe.bpl
+Registration ok
+Pacote "ACBr_CTe.dpk" instalado com sucesso.
+Uninstalling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFSe\DCLACBr_NFSe.dpk
+Cleaning package cache for DCLACBr_NFSe.bpl
+Cleaning ok
+Removing from registry package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_NFSe.bpl
+Unregistration failed
+Uninstallation of package finished
+Cleaning package cache for DCLACBr_NFSeX.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_NFSeX.bpl
+Registration ok
+Pacote "ACBr_NFSeX.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_NFCom.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_NFCom.bpl
+Registration ok
+Pacote "ACBr_NFCom.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_MDFe.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_MDFe.bpl
+Registration ok
+Pacote "ACBr_MDFe.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_GNRE.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_GNRE.bpl
+Registration ok
+Pacote "ACBr_GNRE.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBre_Social.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBre_Social.bpl
+Registration ok
+Pacote "ACBre_Social.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_Reinf.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_Reinf.bpl
+Registration ok
+Pacote "ACBr_Reinf.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_SAT.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_SAT.bpl
+Registration ok
+Pacote "ACBr_SAT.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_SATECFVirtual.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_SATECFVirtual.bpl
+Registration ok
+Pacote "ACBr_SATECFVirtual.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_SATWS.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_SATWS.bpl
+Registration ok
+Pacote "ACBr_SATWS.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_BlocoX.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_BlocoX.bpl
+Registration ok
+Pacote "ACBr_BlocoX.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_PAFNFCe.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_PAFNFCe.bpl
+Registration ok
+Pacote "ACBr_PAFNFCe.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_BPe.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_BPe.bpl
+Registration ok
+Pacote "ACBr_BPe.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_DCe.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_DCe.bpl
+Registration ok
+Pacote "ACBr_DCe.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_ANe.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_ANe.bpl
+Registration ok
+Pacote "ACBr_ANe.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_CIOT.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_CIOT.bpl
+Registration ok
+Pacote "ACBr_CIOT.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_ONE.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_ONE.bpl
+Registration ok
+Pacote "ACBr_ONE.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_NF3e.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_NF3e.bpl
+Registration ok
+Pacote "ACBr_NF3e.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_GTIN.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_GTIN.bpl
+Registration ok
+Pacote "ACBr_GTIN.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_NFGas.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_NFGas.bpl
+Registration ok
+Pacote "ACBr_NFGas.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_NFAg.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_NFAg.bpl
+Registration ok
+Pacote "ACBr_NFAg.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_NFeABI.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_NFeABI.bpl
+Registration ok
+Pacote "ACBr_NFeABI.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_DeRE.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_DeRE.bpl
+Registration ok
+Pacote "ACBr_DeRE.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_TEFD.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_TEFD.bpl
+Registration ok
+Pacote "ACBr_TEFD.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_OFX.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_OFX.bpl
+Registration ok
+Pacote "ACBr_OFX.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_OpenDelivery.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_OpenDelivery.bpl
+Registration ok
+Pacote "ACBr_OpenDelivery.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_Android.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_Android.bpl
+Registration ok
+Pacote "ACBr_Android.dpk" instalado com sucesso.
+Uninstalling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFe\DANFE\NFCe\EscPos\DCLACBr_NFeDanfeESCPOS.dpk
+Cleaning package cache for DCLACBr_NFeDanfeESCPOS.bpl
+Cleaning ok
+Removing from registry package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_NFeDanfeESCPOS.bpl
+Unregistration failed
+Uninstallation of package finished
+Uninstalling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrSAT\Extrato\EscPos\DCLACBr_SATExtratoESCPOS.dpk
+Cleaning package cache for DCLACBr_SATExtratoESCPOS.bpl
+Cleaning ok
+Removing from registry package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_SATExtratoESCPOS.bpl
+Unregistration failed
+Uninstallation of package finished
+Uninstalling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrBPe\DABPE\EscPos\DCLACBr_BPeDabpeESCPOS.dpk
+Cleaning package cache for DCLACBr_BPeDabpeESCPOS.bpl
+Cleaning ok
+Removing from registry package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_BPeDabpeESCPOS.bpl
+Unregistration failed
+Uninstallation of package finished
+Uninstalling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNF3e\DANF3e\EscPos\DCLACBr_NF3eDANF3eESCPOS.dpk
+Cleaning package cache for DCLACBr_NF3eDANF3eESCPOS.bpl
+Cleaning ok
+Removing from registry package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_NF3eDANF3eESCPOS.bpl
+Unregistration failed
+Uninstallation of package finished
+Uninstalling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrBoleto\FC\FPDF\DCLACBr_BoletoFPDF.dpk
+Cleaning package cache for DCLACBr_BoletoFPDF.bpl
+Cleaning ok
+Removing from registry package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_BoletoFPDF.bpl
+Unregistration failed
+Uninstallation of package finished
+Uninstalling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFe\DANFE\NFe\FPDF\DCLACBr_NFeDanfeFPDF.dpk
+Cleaning package cache for DCLACBr_NFeDanfeFPDF.bpl
+Cleaning ok
+Removing from registry package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_NFeDanfeFPDF.bpl
+Unregistration failed
+Uninstallation of package finished
+Uninstalling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFSeX\DANFSE\FPDF\DCLACBr_NFSeXDanfseFPDF.dpk
+Cleaning package cache for DCLACBr_NFSeXDanfseFPDF.bpl
+Cleaning ok
+Removing from registry package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_NFSeXDanfseFPDF.bpl
+Unregistration failed
+Uninstallation of package finished
+Uninstalling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrSAT\Extrato\FPDF\DCLACBr_SATExtratoFPDF.dpk
+Cleaning package cache for DCLACBr_SATExtratoFPDF.bpl
+Cleaning ok
+Removing from registry package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_SATExtratoFPDF.bpl
+Unregistration failed
+Uninstallation of package finished
+Uninstalling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrMDFe\DAMDFE\FPDF\DCLACBr_MDFeDAMDFEFPDF.dpk
+Cleaning package cache for DCLACBr_MDFeDAMDFEFPDF.bpl
+Cleaning ok
+Removing from registry package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_MDFeDAMDFEFPDF.bpl
+Unregistration failed
+Uninstallation of package finished
+Uninstalling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrCTe\DACTE\FPDF\DCLACBr_CTeDacteFPDF.dpk
+Cleaning package cache for DCLACBr_CTeDacteFPDF.bpl
+Cleaning ok
+Removing from registry package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_CTeDacteFPDF.bpl
+Unregistration failed
+Uninstallation of package finished
+Uninstalling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrBPe\DABPE\FPDF\DCLACBr_BPeDABPeFPDF.dpk
+Cleaning package cache for DCLACBr_BPeDABPeFPDF.bpl
+Cleaning ok
+Removing from registry package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_BPeDABPeFPDF.bpl
+Unregistration failed
+Uninstallation of package finished
+Uninstalling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFeABI\DANFEABI\FPDF\DCLACBr_NFeABIDANFeABIFPDF.dpk
+Cleaning package cache for DCLACBr_NFeABIDANFeABIFPDF.bpl
+Cleaning ok
+Removing from registry package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_NFeABIDANFeABIFPDF.bpl
+Unregistration failed
+Uninstallation of package finished
+Cleaning package cache for DCLACBr_NFeDanfeFR.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_NFeDanfeFR.bpl
+Registration ok
+Pacote "ACBr_NFeDanfeFR.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_CTeDacteFR.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_CTeDacteFR.bpl
+Registration ok
+Pacote "ACBr_CTeDacteFR.dpk" instalado com sucesso.
+Uninstalling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFSe\DANFSE\Fast\DCLACBr_NFSeDanfseFR.dpk
+Cleaning package cache for DCLACBr_NFSeDanfseFR.bpl
+Cleaning ok
+Removing from registry package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_NFSeDanfseFR.bpl
+Unregistration failed
+Uninstallation of package finished
+Cleaning package cache for DCLACBr_NFSeXDanfseFR.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_NFSeXDanfseFR.bpl
+Registration ok
+Pacote "ACBr_NFSeXDanfseFR.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_BoletoFR.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_BoletoFR.bpl
+Registration ok
+Pacote "ACBr_BoletoFR.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_MDFeDamdfeFR.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_MDFeDamdfeFR.bpl
+Registration ok
+Pacote "ACBr_MDFeDamdfeFR.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_SATExtratoFR.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_SATExtratoFR.bpl
+Registration ok
+Pacote "ACBr_SATExtratoFR.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_GNREGuiaFR.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_GNREGuiaFR.bpl
+Registration ok
+Pacote "ACBr_GNREGuiaFR.dpk" instalado com sucesso.
+Cleaning package cache for DCLACBr_BPeDabpeFR.bpl
+Cleaning ok
+Registering package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_BPeDabpeFR.bpl
+Registration ok
+Pacote "ACBr_BPeDabpeFR.dpk" instalado com sucesso.
+Uninstalling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFe\DANFE\NFe\Fortes\DCLACBr_NFeDanfeRL.dpk
+Cleaning package cache for DCLACBr_NFeDanfeRL.bpl
+Cleaning ok
+Removing from registry package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_NFeDanfeRL.bpl
+Unregistration failed
+Uninstallation of package finished
+Uninstalling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFSe\DANFSE\Fortes\DCLACBr_NFSeDanfseRL.dpk
+Cleaning package cache for DCLACBr_NFSeDanfseRL.bpl
+Cleaning ok
+Removing from registry package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_NFSeDanfseRL.bpl
+Unregistration failed
+Uninstallation of package finished
+Uninstalling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFSeX\DANFSE\Fortes\DCLACBr_NFSeXDanfseRL.dpk
+Cleaning package cache for DCLACBr_NFSeXDanfseRL.bpl
+Cleaning ok
+Removing from registry package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_NFSeXDanfseRL.bpl
+Unregistration failed
+Uninstallation of package finished
+Uninstalling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrCTe\DACTE\Fortes\DCLACBr_CTeDacteRL.dpk
+Cleaning package cache for DCLACBr_CTeDacteRL.bpl
+Cleaning ok
+Removing from registry package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_CTeDacteRL.bpl
+Unregistration failed
+Uninstallation of package finished
+Uninstalling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrBoleto\FC\Fortes\DCLACBr_BoletoRL.dpk
+Cleaning package cache for DCLACBr_BoletoRL.bpl
+Cleaning ok
+Removing from registry package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_BoletoRL.bpl
+Unregistration failed
+Uninstallation of package finished
+Uninstalling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrMDFe\DAMDFE\Fortes\DCLACBr_MDFeDamdfeRL.dpk
+Cleaning package cache for DCLACBr_MDFeDamdfeRL.bpl
+Cleaning ok
+Removing from registry package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_MDFeDamdfeRL.bpl
+Unregistration failed
+Uninstallation of package finished
+Uninstalling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrSAT\Extrato\Fortes\DCLACBr_SATExtratoRL.dpk
+Cleaning package cache for DCLACBr_SATExtratoRL.bpl
+Cleaning ok
+Removing from registry package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_SATExtratoRL.bpl
+Unregistration failed
+Uninstallation of package finished
+Uninstalling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrGNRE\GNRE\Fortes\DCLACBr_GNREGuiaRL.dpk
+Cleaning package cache for DCLACBr_GNREGuiaRL.bpl
+Cleaning ok
+Removing from registry package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_GNREGuiaRL.bpl
+Unregistration failed
+Uninstallation of package finished
+Uninstalling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNF3e\DANF3e\Fortes\DCLACBr_NF3eDANF3eRL.dpk
+Cleaning package cache for DCLACBr_NF3eDANF3eRL.bpl
+Cleaning ok
+Removing from registry package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_NF3eDANF3eRL.bpl
+Unregistration failed
+Uninstallation of package finished
+Uninstalling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrDCe\DACE\Fortes\DCLACBr_DCeDACERL.dpk
+Cleaning package cache for DCLACBr_DCeDACERL.bpl
+Cleaning ok
+Removing from registry package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_DCeDACERL.bpl
+Unregistration failed
+Uninstallation of package finished
+Uninstalling package D:\Componentes\ACBr\Pacotes\Delphi\ACBrDFe\ACBrNFCom\DANFCom\Fortes\DCLACBr_NFComDANFComRL.dpk
+Cleaning package cache for DCLACBr_NFComDANFComRL.bpl
+Cleaning ok
+Removing from registry package D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release\DCLACBr_NFComDANFComRL.bpl
+Unregistration failed
+Uninstallation of package finished
+
+INSTALANDO OUTROS REQUISITOS...
+Limpeza library path com sucesso
+Cópia dos arquivos necessário feita com sucesso para: D:\Componentes\ACBr\Lib\Delphi\LibD37\Win32\Release
+AVISO: Arquivo já se encontra no destino. Não sobrescrito: "C:\WINDOWS\SysWOW64\libcrypto-1_1.dll"
+AVISO: Arquivo já se encontra no destino. Não sobrescrito: "C:\WINDOWS\SysWOW64\libssl-1_1.dll"
+OPENSSL instalado com sucesso em "C:\WINDOWS\SysWOW64"
